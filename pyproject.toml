@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suserror"
+version = "0.2.1"
+authors = [
+  { name="Ketan", email="dev@example.com" },
+]
+description = "A lightweight developer utility that plays professional/chaotic sound effects on Python exceptions."
+readme = "README.md"
+requires-python = ">=3.8"
+keywords = ["error", "sound", "utility", "debugging", "fun", "exception"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Debuggers",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pygame>=2.0.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/Ketan6969/suserror"
+"Bug Tracker" = "https://github.com/Ketan6969/suserror/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["suserror*"]
+
+[tool.setuptools.package-data]
+suserror = ["sounds/*.mp3"]
